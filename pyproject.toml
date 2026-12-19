@@ -19,6 +19,7 @@ keywords = ["packaging", "Simple Repository API",
 classifiers = [
     "Topic :: Software Development :: Libraries :: Python Modules",
     "License :: OSI Approved :: BSD License",
+    "Development Status :: 7 - Inactive",
 ]
 dynamic = ["description"]
 
