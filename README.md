@@ -1,5 +1,8 @@
 # mousebender
 
+> [!WARNING]
+> This project has been retired in favour of ['packaging'](https://pypi.org/project/packaging/) and it's `packaging.index` module.
+
 Produce/consume dependency lock files for Python
 
 ## Important Links
